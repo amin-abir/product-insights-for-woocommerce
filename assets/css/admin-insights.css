@@ -1,0 +1,107 @@
+/**
+ * Woo Product Insights – Admin Styles
+ * @since 1.0.0
+ */
+
+/* Layout grid */
+#woocommerce-product-data .wpi-insights-stats {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 20px;
+	clear: both;
+	margin-top: 15px;
+}
+
+/* Stat boxes */
+.wpi-stat-box {
+	background: #f9f9f9;
+	border: 1px solid #ddd;
+	border-radius: 6px;
+	padding: 20px;
+	text-align: center;
+	box-sizing: border-box;
+}
+
+/* Highlighted conversion box */
+.wpi-stat-box.wpi-stat-highlight {
+	background: #e7f5fe;
+	border-color: #2271b1;
+}
+
+/* Labels */
+.wpi-stat-label {
+	font-size: 14px;
+	color: #555;
+	margin-bottom: 8px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 6px;
+}
+
+/* Values */
+.wpi-stat-value {
+	font-size: 28px;
+	font-weight: 600;
+	line-height: 1.2;
+}
+
+/* Conversion status label */
+.wpi-status {
+	margin-top: 8px;
+	font-size: 13px;
+	font-weight: 600;
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+}
+
+.wpi-status.high {
+	color: #2e8540;
+}
+
+.wpi-status.medium {
+	color: #dba617;
+}
+
+.wpi-status.low {
+	color: #b32d2e;
+}
+
+/* Conversion note */
+.wpi-stat-note {
+	margin-top: 6px;
+	font-size: 13px;
+	color: #666;
+}
+
+/* No-data message */
+.wpi-no-data-message {
+	margin-top: 15px;
+	padding: 10px 12px;
+	background: #fff8e5;
+	border: 1px solid #e6c200;
+	border-radius: 4px;
+	color: #8a6d00;
+	font-size: 13px;
+	display: flex;
+	align-items: center;
+	gap: 6px;
+}
+
+/* Header spacing */
+.wpi-insights-header {
+	margin-bottom: 10px;
+}
+
+/* Footer note */
+.wpi-insights-footer {
+	margin-top: 15px;
+}
+
+/* Responsive */
+@media (max-width: 782px) {
+	#woocommerce-product-data .wpi-insights-stats {
+		grid-template-columns: 1fr;
+	}
+}

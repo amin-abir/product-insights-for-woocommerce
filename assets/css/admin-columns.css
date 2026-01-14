@@ -1,0 +1,39 @@
+/* Woo Product Insights – Admin Product List Columns */
+
+.wp-list-table .column-wpi_conversion {
+	width: 110px;
+	text-align: center;
+}
+
+.wpi-no-data {
+	color: #a7aaad;
+	font-size: 14px;
+}
+
+.wpi-hint {
+	font-size: 11px;
+	color: #757575;
+	margin-top: 2px;
+	line-height: 1.3;
+}
+
+.wpi-conversion {
+	font-weight: 600;
+	font-size: 13px;
+}
+
+.wpi-conversion.wpi-excellent {
+	color: #008a00;
+}
+
+.wpi-conversion.wpi-good {
+	color: #2271b1;
+}
+
+.wpi-conversion.wpi-average {
+	color: #c09800;
+}
+
+.wpi-conversion.wpi-low {
+	color: #d63638;
+}
